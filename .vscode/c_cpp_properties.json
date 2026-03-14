@@ -1,0 +1,41 @@
+{
+    "configurations": [
+        {
+            "name": "Linux (for WSL2)",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "/usr/include/x86_64-linux-gnu"
+            ],
+            "defines": [
+                "__GNUC__",
+                "_M_X86",
+                "_ILP32",
+                "_LP32"
+            ],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c99",
+            "intelliSenseMode": "linux-gcc-x86",
+            "browse": {
+                "path": [
+                    "${workspaceFolder}",
+                    "/usr/include"
+                ],
+                "limitSymbolsToIncludedHeaders": true,
+                "databaseFilename": ""
+            }
+        },
+        {
+            "name": "Windows",
+            "includePath": [
+                "${workspaceFolder}/include"
+            ],
+            "defines": [
+                "_WIN32"
+            ],
+            "compilerPath": "C:/Program Files/mingw-w64/x86_64-8.1-posix-seh-rt_v6-rev0/mingw64/bin/gcc.exe",
+            "cStandard": "c99",
+            "intelliSenseMode": "windows-gcc-x86"
+        }
+    ],
+    "version": 4
+}
